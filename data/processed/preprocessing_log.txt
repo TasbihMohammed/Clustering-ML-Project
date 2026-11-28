@@ -1,0 +1,11 @@
+Raw shape: (2240, 29)
+Dropped constant columns: ['Z_CostContact', 'Z_Revenue']
+Removed 182 duplicate rows (identical on every column except ID)
+Removed 4 rows with invalid Marital_Status (Absurd/YOLO)
+Removed 3 rows with Age > 100 (impossible birth years)
+Removed 1 rows with Income > 200,000
+Imputed 24 missing Income values (median per Education level)
+Rows after cleaning: 2240 -> 2050
+Removed 6 rows with zero purchases
+Final shape (clean_data): (2044, 37)
+Final shape (model_ready): (2044, 12)
