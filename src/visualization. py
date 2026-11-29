@@ -1,0 +1,20 @@
+import matplotlib.pyplot as plt
+import seaborn as sns
+from sklearn.decomposition import PCA
+import pandas as pd
+
+def plot_clusters_pca(X, labels, title="Clusters PCA Visualization"):
+    pca = PCA(n_components=2, random_state=42)
+    X_pca = pca.fit_transform(X)
+    
+    df_plot = pd.DataFrame(data=X_pca, columns=['PCA1', 'PCA2'])
+    df_plot['Cluster'] = labels
+    
+    plt.figure(figsize=(10, 7))
+    sns.scatterplot(x='PCA1', y='PCA2', hue='Cluster', palette='viridis', data=df_plot, alpha=0.7)
+    plt.title(title)
+    plt.xlabel(f'PCA 1 (Variance: {pca.explained_variance_ratio_[0]:.2f})')
+    plt.ylabel(f'PCA 2 (Variance: {pca.explained_variance_ratio_[1]:.2f})')
+    plt.legend(title='Cluster')
+    plt.grid(True)
+  plt.show()
