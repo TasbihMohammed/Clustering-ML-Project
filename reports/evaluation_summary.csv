@@ -1,6 +1,6 @@
 method,n_clusters,noise_%,smallest_cluster,largest_cluster,silhouette,davies_bouldin,calinski_harabasz,verdict
-K-Means (k=2),2,0.0,942,1102,0.2076,1.8042,595.2311,Best valid score; coarse (2 segments)
-"Hierarchical (average, k=3)",3,0.0,2,2037,0.333,1.0294,12.083,Degenerate (5 / 2 / 2037)
+K-Means (k=2),2,0.0,942,1102,0.2076,1.8042,595.2311,Best silhouette among valid models; coarse (2 segments)
+"Hierarchical (Ward, k=3)",3,0.0,494,820,0.1479,2.0365,426.2914,Balanced 3 segments; weak separation
 DBSCAN (PCA-8D),2,11.1,604,1213,0.1077,2.9153,181.3392,Splits on household status; 11% noise
 "GMM (diag, k=3)",3,0.0,472,793,0.159,2.0169,438.8616,"Balanced, interpretable (3 segments)"
-"Hierarchical (ward, k=3) - supplementary",3,0.0,494,820,0.1479,2.0365,426.2914,"Supplementary, weak separation"
+"Hierarchical (average, k=3) - rejected",3,0.0,2,2037,0.333,1.0294,12.083,Rejected: degenerate (5 / 2 / 2037)

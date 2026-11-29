@@ -18,7 +18,7 @@ from sklearn.metrics import (
 METHODS = ["kmeans", "hierarchical", "dbscan", "gmm"]
 NAMES = {
     "kmeans": "K-Means (k=2)",
-    "hierarchical": "Hierarchical (average, k=3)",
+    "hierarchical": "Hierarchical (Ward, k=3)",
     "dbscan": "DBSCAN (PCA-8D)",
     "gmm": "GMM (diag, k=3)",
 }
